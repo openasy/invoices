@@ -13,6 +13,8 @@
     "members": "Üyeler",
     "signIn": "Giriş",
     "apiTokens": "API anahtarları",
+    "auditLog": "Denetim kaydı",
+    "backups": "Yedekler",
     "account": "Hesap"
   },
   "roles": {
@@ -45,6 +47,10 @@
     "signinDetail": "İnsanlar nasıl giriş yapar: şifreler ve OIDC ile kimlik sağlayıcılar.",
     "tokens": "API anahtarları",
     "tokensDetail": "Betikler ve diğer ürünler için anahtarlar; her birinin bir rolü ve bitiş tarihi var. Time düzenleyici rolünde, Audience silme istekleri yönetici rolünde bir anahtar ister.",
+    "audit-log": "Denetim kaydı",
+    "audit-logDetail": "Kim ne yaptı ve ne reddedildi.",
+    "backups": "Yedekler",
+    "backupsDetail": "Bu ürünün veritabanı kopyaları ve geri yükleme.",
     "adminsOnly": "Bunu yalnızca yöneticiler görür",
     "askAnAdmin": "Invoices'ın bir yöneticisine sorun.",
     "signOut": "Çıkış yap"
