@@ -51,7 +51,6 @@ reminders:
 
 email_on_issue: true # each invoice is emailed to the customer with its PDF and XML
 
-
 # mail:
 #   host: smtp.example.com
 #   port: 587
